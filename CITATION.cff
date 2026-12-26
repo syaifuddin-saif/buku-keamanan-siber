@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Jika memakai kode ini, mohon sitasi seperti berikut."
+title: "Berkas pendamping buku Keamanan Siber: Memahami Serangan, Merancang Pertahanan"
+type: software
+authors:
+  - family-names: "Syaifuddin"
+license: MIT
+version: 0.1.0

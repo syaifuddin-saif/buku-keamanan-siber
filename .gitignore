@@ -1,0 +1,6 @@
+# kunci, sertifikat, dan rekaman dari praktik
+*.pem
+*.key
+*.pcap
+__pycache__/
+.DS_Store
