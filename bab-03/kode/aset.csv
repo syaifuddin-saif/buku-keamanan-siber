@@ -1,0 +1,8 @@
+id,aset,kelompok,pemilik,lokasi,kepentingan
+A1,Laptop yang menjalankan Kali,perangkat keras,mahasiswa,meja kerja,tinggi
+A2,Sistem Kali Linux,perangkat lunak,mahasiswa,mesin virtual,tinggi
+A3,VM target Metasploitable 2,perangkat lunak,mahasiswa,di dalam Kali,rendah
+A4,Layanan SSH pada Kali,perangkat lunak,mahasiswa,di dalam Kali,sedang
+A5,Laporan dan catatan praktikum,informasi,mahasiswa,folder pribadi,tinggi
+A6,Snapshot bersih VM target,informasi,mahasiswa,berkas kerja.qcow2,sedang
+A7,Jaringan virtual tap0,infrastruktur,mahasiswa,di dalam Kali,sedang

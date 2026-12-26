@@ -1,0 +1,5 @@
+{
+  "id.example.absensi": ["INTERNET", "CAMERA"],
+  "id.example.senter": ["CAMERA"],
+  "id.example.parkir": ["INTERNET", "ACCESS_FINE_LOCATION"]
+}

@@ -1,0 +1,21 @@
+# Aturan yang TIDAK sesuai kebijakan. Temukan kesalahannya.
+define WEB = 192.0.2.10
+define RESOLVER = 198.51.100.53
+
+table ip kampus {
+  chain terusan {
+    type filter hook forward priority 0; policy drop;
+    ct state established,related accept
+    iifname "luar" oifname "dmz" tcp dport 80 accept
+    # sementara, untuk pemindahan data
+    iifname "dmz" accept
+    iifname "luar" drop
+    iifname "lan" oifname "luar" tcp dport { 80, 443 } accept
+    iifname "lan" oifname "luar" ip daddr $RESOLVER \
+      udp dport 53 accept
+    iifname "luar" oifname "dmz" ip daddr $WEB \
+      tcp dport 443 accept
+    iifname "lan" oifname "dmz" ip daddr $WEB \
+      tcp dport 22 accept
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "gerbang-pesanan": {
+    "model": "PaaS",
+    "data": "terbatas",
+    "publik": true,
+    "enkripsi": true,
+    "mfa_admin": true,
+    "log_hari": 0,
+    "hari_tambalan_os": 12
+  },
+  "surel-kampus": {
+    "model": "SaaS",
+    "data": "terbatas",
+    "publik": false,
+    "enkripsi": true,
+    "mfa_admin": true,
+    "log_hari": 180,
+    "hari_tambalan_os": 9
+  },
+  "portal-mahasiswa": {
+    "model": "IaaS",
+    "data": "terbatas",
+    "publik": false,
+    "enkripsi": false,
+    "mfa_admin": true,
+    "log_hari": 180,
+    "hari_tambalan_os": 75
+  },
+  "situs-humas": {
+    "model": "PaaS",
+    "data": "umum",
+    "publik": true,
+    "enkripsi": true,
+    "mfa_admin": true,
+    "log_hari": 180,
+    "hari_tambalan_os": 64
+  }
+}

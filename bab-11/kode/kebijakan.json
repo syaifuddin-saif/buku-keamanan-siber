@@ -1,0 +1,12 @@
+{
+  "pengguna": {
+    "bagas": ["ti"],
+    "hendra": ["dosen"],
+    "wulan": ["keuangan"]
+  },
+  "sumber": {
+    "/nilai": ["dosen"],
+    "/anggaran": ["keuangan"],
+    "/status": ["ti", "dosen", "keuangan"]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "pemicu": ["gagal"],
+  "ambang": 5,
+  "detik": 4,
+  "kecuali": ["198.51.100.53"]
+}

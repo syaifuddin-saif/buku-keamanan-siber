@@ -1,0 +1,6 @@
+[
+  {"dari": "kamera", "ke": "perekam", "port": 5540},
+  {"dari": "operator", "ke": "perekam", "port": 8443},
+  {"dari": "operator", "ke": "perantara", "port": 5020},
+  {"dari": "perantara", "ke": "pompa", "port": 5020}
+]

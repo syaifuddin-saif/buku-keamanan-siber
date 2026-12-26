@@ -1,0 +1,12 @@
+2026-06-12T09:02 hendra pengampu nilai:isi IF201
+2026-06-12T09:15 nisa asisten draf:isi IF201
+2026-06-12T09:20 nisa mahasiswa nilai:baca IF305
+2026-06-12T10:05 raka mahasiswa nilai:baca IF201
+2026-06-12T13:30 wulan penyetuju nilai:sahkan IF201
+2026-06-12T13:41 hendra pengampu nilai:sahkan IF201
+2026-06-12T23:47 nisa asisten nilai:isi IF201
+2026-06-12T23:47 nisa asisten nilai:sahkan IF201
+2026-06-12T23:48 nisa pengampu nilai:isi IF201
+2026-06-12T23:49 nisa penyetuju nilai:sahkan IF201
+2026-06-13T08:10 nisa asisten tugas:baca IF201
+2026-06-13T08:30 hendra pengampu nilai:baca IF201

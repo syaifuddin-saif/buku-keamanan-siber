@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["model", "data", "publik", "enkripsi",
+               "mfa_admin", "log_hari", "hari_tambalan_os"],
+  "additionalProperties": false,
+  "properties": {
+    "model": {"enum": ["IaaS", "PaaS", "SaaS"]},
+    "data": {"enum": ["umum", "terbatas"]},
+    "publik": {"type": "boolean"},
+    "enkripsi": {"const": true},
+    "mfa_admin": {"const": true},
+    "log_hari": {"type": "integer", "minimum": 180},
+    "hari_tambalan_os": {"type": "integer", "maximum": 30}
+  },
+  "if": {"properties": {"data": {"const": "terbatas"}}},
+  "then": {"properties": {"publik": {"const": false}}}
+}

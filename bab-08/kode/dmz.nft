@@ -1,0 +1,33 @@
+# Aturan kampus rekaan. Nomor K merujuk ke tabel kebijakan.
+define LAN = 203.0.113.0/24
+define DMZ = 192.0.2.0/24
+define WEB = 192.0.2.10
+define ADMIN = 203.0.113.9
+define RESOLVER = 198.51.100.53
+
+table ip kampus {
+  chain terusan {
+    type filter hook forward priority 0; policy drop;
+    # antipemalsuan
+    iifname "luar" ip saddr { $LAN, $DMZ } counter drop
+    iifname "lan" ip saddr != $LAN counter drop
+    iifname "dmz" ip saddr != $DMZ counter drop
+    # koneksi yang sudah tercatat
+    ct state established,related accept
+    # K1: web dari LAN
+    iifname "lan" oifname "luar" tcp dport { 80, 443 } accept
+    # K2: DNS dari LAN ke resolver penyedia
+    iifname "lan" oifname "luar" ip daddr $RESOLVER \
+      udp dport 53 accept
+    iifname "lan" oifname "luar" ip daddr $RESOLVER \
+      tcp dport 53 accept
+    # K3: situs kampus untuk umum
+    iifname "luar" oifname "dmz" ip daddr $WEB \
+      tcp dport { 80, 443 } accept
+    # K4: SSH dari komputer pengelola
+    iifname "lan" oifname "dmz" ip saddr $ADMIN ip daddr $WEB \
+      tcp dport 22 accept
+    # K5: sisanya dihitung, lalu dibuang
+    counter
+  }
+}

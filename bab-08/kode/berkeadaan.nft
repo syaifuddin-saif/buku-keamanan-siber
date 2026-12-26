@@ -1,0 +1,12 @@
+table ip kampus {
+  chain terusan {
+    type filter hook forward priority 0; policy drop;
+    # 1. paket dari koneksi yang sudah tercatat
+    ct state established,related counter accept
+    # 2. permintaan web dari LAN
+    iifname "lan" oifname "luar" tcp dport { 80, 443 } \
+      ct state new counter accept
+    # 3. sisanya dihitung, lalu dibuang oleh nilai bawaan
+    counter
+  }
+}

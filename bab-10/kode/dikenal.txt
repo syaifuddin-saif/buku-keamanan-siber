@@ -1,0 +1,2 @@
+labmitra.example
+kampus.example

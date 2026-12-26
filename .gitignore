@@ -4,3 +4,6 @@
 *.pcap
 __pycache__/
 .DS_Store
+
+# rekaman rekaan Bab 7 memang disertakan
+!bab-07/kode/*.pcap

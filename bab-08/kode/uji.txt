@@ -1,0 +1,12 @@
+# no zona asal         tujuan        protokol port harapan
+1  lan  203.0.113.20  198.51.100.2  tcp 443  lolos
+2  lan  203.0.113.20  198.51.100.2  tcp 25   tertahan
+3  lan  203.0.113.20  198.51.100.53 udp 53   lolos
+4  lan  203.0.113.20  198.51.100.53 tcp 53   lolos
+5  luar 198.51.100.2  192.0.2.10    tcp 443  lolos
+6  luar 198.51.100.2  192.0.2.10    tcp 22   tertahan
+7  luar 198.51.100.2  203.0.113.50  tcp 5432 tertahan
+8  lan  203.0.113.9   192.0.2.10    tcp 22   lolos
+9  lan  203.0.113.20  192.0.2.10    tcp 22   tertahan
+10 dmz  192.0.2.10    203.0.113.50  tcp 5432 tertahan
+11 dmz  192.0.2.10    198.51.100.2  tcp 443  tertahan

@@ -1,0 +1,11 @@
+{
+  "kuis-daring": {
+    "model": "SaaS",
+    "data": "terbatas",
+    "publik": true,
+    "enkripsi": true,
+    "mfa_admin": false,
+    "log_hari": 30,
+    "hari_tambalan_os": 41
+  }
+}

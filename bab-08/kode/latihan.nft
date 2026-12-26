@@ -1,0 +1,13 @@
+# Aturan kampus cabang rekaan untuk Latihan 5.
+table ip cabang {
+  chain terusan {
+    type filter hook forward priority 0; policy accept;
+    ct state established,related accept
+    iifname "luar" oifname "lan" tcp sport 443 accept
+    iifname "lan" oifname "luar" tcp dport 443 accept
+    iifname "lan" oifname "luar" udp dport 53 accept
+    iifname "luar" oifname "dmz" ip daddr 192.0.2.10 \
+      tcp dport 443 accept
+    iifname "luar" oifname "lan" drop
+  }
+}

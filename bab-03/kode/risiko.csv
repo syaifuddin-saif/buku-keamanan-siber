@@ -1,0 +1,22 @@
+aset,ancaman,peluang,dampak
+Ponsel,Kerahasiaan,sedang,sedang
+Ponsel,Integritas,rendah,sedang
+Ponsel,Ketersediaan,sedang,sedang
+Komputer pribadi,Kerahasiaan,sedang,sedang
+Komputer pribadi,Integritas,sedang,sedang
+Komputer pribadi,Ketersediaan,sedang,rendah
+Jaringan lokal,Kerahasiaan,rendah,sedang
+Jaringan lokal,Integritas,rendah,sedang
+Jaringan lokal,Ketersediaan,sedang,rendah
+Penyimpanan cloud,Kerahasiaan,sedang,tinggi
+Penyimpanan cloud,Integritas,sedang,sedang
+Penyimpanan cloud,Ketersediaan,rendah,tinggi
+Situs web,Kerahasiaan,sedang,tinggi
+Situs web,Integritas,sedang,tinggi
+Situs web,Ketersediaan,sedang,sedang
+Layanan pendukung,Kerahasiaan,rendah,tinggi
+Layanan pendukung,Integritas,rendah,tinggi
+Layanan pendukung,Ketersediaan,rendah,sedang
+Surel dan kalender,Kerahasiaan,sedang,sedang
+Surel dan kalender,Integritas,tinggi,tinggi
+Surel dan kalender,Ketersediaan,rendah,sedang

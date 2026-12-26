@@ -1,0 +1,4 @@
+aturan,arah,lama,baru,A,B,C,D
+panjang kata sandi,min,6,8,8,6,7,15
+persetujuan akses,min,1,2,2,1,2,2
+batas kegagalan,maks,50,50,100,100,100,100

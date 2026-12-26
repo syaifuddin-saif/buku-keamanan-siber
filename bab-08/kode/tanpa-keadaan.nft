@@ -1,0 +1,11 @@
+table ip kampus {
+  chain terusan {
+    type filter hook forward priority 0; policy drop;
+    # 1. permintaan web dari LAN
+    iifname "lan" oifname "luar" tcp sport 1024-65535 \
+      tcp dport { 80, 443 } counter accept
+    # 2. balasan web, dikenali dari port asal dan ACK
+    iifname "luar" oifname "lan" tcp sport { 80, 443 } \
+      tcp dport 1024-65535 tcp flags & ack == ack counter accept
+  }
+}

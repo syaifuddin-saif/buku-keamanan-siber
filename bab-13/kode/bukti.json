@@ -1,0 +1,25 @@
+{
+  "dugaan": {
+    "A": "pemilik akun memasangnya sendiri",
+    "B": "orang lain memakai sesi yang tertinggal",
+    "C": "pihak luar menguasai akun dari jauh"
+  },
+  "bukti": [
+    {"isi": "akun pemasang milik seorang mahasiswa",
+     "mudah_dipalsukan": true, "A": 1, "B": 1, "C": 1},
+    {"isi": "nama pemilik akun ada pada data berkas",
+     "mudah_dipalsukan": true, "A": 1, "B": 0, "C": 0},
+    {"isi": "salam penutup mirip gaya pemilik akun",
+     "mudah_dipalsukan": true, "A": 1, "B": 0, "C": 0},
+    {"isi": "dikirim dari komputer lab 10.13.4.21",
+     "mudah_dipalsukan": false, "A": 1, "B": 1, "C": -1},
+    {"isi": "sesi dibuka 08.55, tanpa login baru",
+     "mudah_dipalsukan": false, "A": 1, "B": 1, "C": -1},
+    {"isi": "09.40 pemilik akun ujian di ruang lain",
+     "mudah_dipalsukan": false, "A": -1, "B": 1, "C": 1}
+  ],
+  "belum_diketahui": [
+    "siapa yang duduk di komputer lab pukul 09.40",
+    "apakah ada yang menyuruh orang itu"
+  ]
+}

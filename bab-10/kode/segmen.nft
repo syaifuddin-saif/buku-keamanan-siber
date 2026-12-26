@@ -1,0 +1,10 @@
+table inet kampus {
+  chain antar {
+    type filter hook forward priority 0; policy drop;
+    ct state established,related accept
+    iifname "ke-pemasok" oifname "ke-pesanan" tcp dport 8080 accept
+    iifname "ke-pesanan" oifname "ke-keuangan" tcp dport 8080 accept
+    oifname "ke-luar" counter drop
+    counter drop
+  }
+}

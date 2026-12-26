@@ -1,0 +1,7 @@
+table ip kampus {
+  chain terusan {
+    type filter hook forward priority 0; policy drop;
+    ct state established,related accept
+    iifname "lan" oifname "luar" tcp dport 21 accept
+  }
+}

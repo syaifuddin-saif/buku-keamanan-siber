@@ -1,0 +1,6 @@
+{
+  "pemicu": ["syn", "gagal"],
+  "ambang": 3,
+  "detik": 60,
+  "kecuali": []
+}

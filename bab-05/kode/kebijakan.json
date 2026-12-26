@@ -1,0 +1,15 @@
+{
+  "peran": {
+    "mahasiswa": ["nilai:baca"],
+    "asisten": ["tugas:baca", "draf:isi"],
+    "pengampu": ["tugas:baca", "draf:isi", "nilai:baca", "nilai:isi"],
+    "penyetuju": ["nilai:baca", "nilai:sahkan"]
+  },
+  "pengguna": {
+    "raka": ["mahasiswa"],
+    "nisa": ["mahasiswa", "asisten"],
+    "hendra": ["pengampu"],
+    "wulan": ["penyetuju"]
+  },
+  "terpisah": [["pengampu", "penyetuju"]]
+}
