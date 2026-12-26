@@ -4,5 +4,7 @@ title: "Berkas pendamping buku Keamanan Siber: Memahami Serangan, Merancang Pert
 type: software
 authors:
   - family-names: "Syaifuddin"
+    alias: "Saif"
+    affiliation: "Universitas Muhammadiyah Malang"
 license: MIT
 version: 0.1.0
